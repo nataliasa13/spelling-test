@@ -1272,6 +1272,38 @@ button.activity-choice:not(:disabled):active {
   border-top: 1px dashed rgb(95 135 137 / 35%);
 }
 
+.ask-ai--bare {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: none;
+}
+
+.ask-ai-home {
+  margin-top: 12px;
+  border-radius: 16px;
+}
+
+.ask-ai-home--open {
+  background: #fff;
+  box-shadow: 0 4px 14px rgb(49 49 49 / 8%);
+}
+
+.ask-ai-home--open .activity-choice--ai {
+  box-shadow: none;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+}
+
+.ask-ai-home__panel {
+  padding: 14px 16px 16px;
+}
+
+.activity-choice--ai {
+  background: linear-gradient(135deg, rgb(95 135 137 / 14%), rgb(120 90 180 / 10%));
+  border-color: rgb(95 135 137 / 35%);
+  color: var(--stp-charcoal);
+}
+
 .ask-ai__title {
   margin: 0 0 0.25rem;
   font-size: 1rem;

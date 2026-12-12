@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
+import { AskAiHomeCard } from '../components/AskAiHomeCard'
 import { SpellingLangSwitcher } from '../components/SpellingLangSwitcher'
 import { getWordsForLang } from '../config/languages'
 import { useAppState } from '../context/AppState'
@@ -199,6 +200,15 @@ export function HomePage() {
               </Link>
             </div>
           </nav>
+
+          {mistakeWordCount > 0 ? (
+            <AskAiHomeCard
+              key={`ai-${practiceLang}`}
+              progress={progress}
+              lang={practiceLang}
+              words={langList}
+            />
+          ) : null}
         </>
       ) : null}
 

@@ -9,6 +9,8 @@ import {
 
 type Props = {
   prompt: string
+  /** false cuando el contenedor ya pone su propio título (p. ej. la tarjeta de la home). */
+  showHeading?: boolean
 }
 
 async function copyText(text: string): Promise<boolean> {
@@ -21,7 +23,7 @@ async function copyText(text: string): Promise<boolean> {
 }
 
 /** Botones para abrir una IA externa con el resumen de errores (pensado para el adulto). */
-export function AskAiPanel({ prompt }: Props) {
+export function AskAiPanel({ prompt, showHeading = true }: Props) {
   const { t } = useTranslation()
   const [status, setStatus] = useState<'idle' | 'copied' | 'pasteHint' | 'copyFailed'>('idle')
 
@@ -40,11 +42,19 @@ export function AskAiPanel({ prompt }: Props) {
   }
 
   return (
-    <section className="ask-ai" aria-labelledby="ask-ai-title">
-      <h3 id="ask-ai-title" className="ask-ai__title">
-        {t('ai.title')}
-      </h3>
-      <p className="muted ask-ai__hint">{t('ai.hint')}</p>
+    <section
+      className={`ask-ai${showHeading ? '' : ' ask-ai--bare'}`}
+      aria-label={showHeading ? undefined : t('ai.title')}
+      aria-labelledby={showHeading ? 'ask-ai-title' : undefined}
+    >
+      {showHeading ? (
+        <>
+          <h3 id="ask-ai-title" className="ask-ai__title">
+            {t('ai.title')}
+          </h3>
+          <p className="muted ask-ai__hint">{t('ai.hint')}</p>
+        </>
+      ) : null}
       <div className="ask-ai__buttons">
         {AI_PROVIDERS.map((p) => (
           <button key={p} type="button" className="btn ask-ai__btn" onClick={() => open(p)}>
