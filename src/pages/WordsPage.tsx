@@ -6,6 +6,7 @@ import { useAppState } from '../context/AppState'
 import { ListenAgainButton } from '../components/ListenAgainButton'
 import { FrequentMistakesPanel } from '../components/FrequentMistakesPanel'
 import { getFrequentMistakes, getWordProgress } from '../lib/progress'
+import { buildAiReviewPrompt } from '../lib/aiPrompt'
 import { getSentenceText, hasSentence } from '../lib/sentence'
 import type { SpellingLang } from '../types'
 
@@ -118,7 +119,10 @@ export function WordsPage() {
         </p>
       )} */}
       {showMistakes ? (
-        <FrequentMistakesPanel mistakes={mistakes} />
+        <FrequentMistakesPanel
+          mistakes={mistakes}
+          aiPrompt={buildAiReviewPrompt(t, progress, practiceLang, words)}
+        />
       ) : (
         <>
           {showSentences && sentenceParagraphs.length > 0 ? (

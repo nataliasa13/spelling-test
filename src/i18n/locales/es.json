@@ -226,5 +226,32 @@
     "voiceDeviceEmpty": "No hay voces disponibles. Prueba en otro navegador o vuelve a Piper.",
     "voiceNetwork": "en red",
     "voicePreview": "Probar"
+  },
+  "ai": {
+    "title": "¿Quieres más ayuda? Pregunta a una IA",
+    "hint": "Para adultos: abre tu IA con un resumen de estos errores (sin el nombre del niño) y pide explicaciones y ejercicios.",
+    "provider": {
+      "chatgpt": "ChatGPT",
+      "claude": "Claude",
+      "perplexity": "Perplexity",
+      "gemini": "Gemini"
+    },
+    "copy": "Copiar texto",
+    "preview": "Ver el texto que se enviará",
+    "status": {
+      "copied": "Texto copiado. Si la IA no lo muestra, pégalo en el chat.",
+      "pasteHint": "Texto copiado. Pégalo en el chat de Gemini.",
+      "copyFailed": "No se ha podido copiar. Ábrelo en «Ver el texto que se enviará» y cópialo a mano."
+    },
+    "prompt": {
+      "lang": {
+        "english": "inglés",
+        "spanish": "castellano"
+      },
+      "mistakeLine_one": "- {{word}} (1 fallo)",
+      "mistakeLine": "- {{word}} ({{count}} fallos)",
+      "masteredNone": "ninguna todavía",
+      "template": "Ayúdame a repasar ortografía con un niño de primaria. Está practicando el dictado semanal en {{language}}.\n\nErrores de esta semana (palabra correcta → lo que escribió, nº de veces):\n{{mistakes}}\n\nPalabras de la lista que ya domina: {{mastered}}\n\nPor favor:\n1. Agrupa los errores por patrón (p. ej. b/v, h muda, tildes, letras dobles) y dime cuál es el más importante.\n2. Para cada patrón, explica la regla en 2-3 frases que entienda un niño de primaria, con un truco para recordarla.\n3. Si alguna palabra no sigue ninguna regla y hay que memorizarla, dilo claramente; no inventes reglas.\n4. Propón 5 palabras nuevas con el mismo patrón para practicar y un juego o ejercicio corto de 5 minutos.\n\nResponde breve, en español, con títulos y listas."
+    }
   }
 }

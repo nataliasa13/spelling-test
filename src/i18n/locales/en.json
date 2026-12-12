@@ -226,5 +226,32 @@
     "voiceDeviceEmpty": "No voices available. Try another browser or switch back to Piper.",
     "voiceNetwork": "network",
     "voicePreview": "Preview"
+  },
+  "ai": {
+    "title": "Want more help? Ask an AI",
+    "hint": "For grown-ups: open your AI with a summary of these mistakes (no child's name) and ask for explanations and exercises.",
+    "provider": {
+      "chatgpt": "ChatGPT",
+      "claude": "Claude",
+      "perplexity": "Perplexity",
+      "gemini": "Gemini"
+    },
+    "copy": "Copy text",
+    "preview": "See the text that will be sent",
+    "status": {
+      "copied": "Text copied. If the AI doesn't show it, paste it into the chat.",
+      "pasteHint": "Text copied. Paste it into the Gemini chat.",
+      "copyFailed": "Couldn't copy. Open “See the text that will be sent” and copy it by hand."
+    },
+    "prompt": {
+      "lang": {
+        "english": "English",
+        "spanish": "Spanish"
+      },
+      "mistakeLine_one": "- {{word}} (1 mistake)",
+      "mistakeLine": "- {{word}} ({{count}} mistakes)",
+      "masteredNone": "none yet",
+      "template": "Help me review spelling with a primary school child. They are practising their weekly {{language}} spelling test.\n\nThis week's mistakes (correct word → what they wrote, number of times):\n{{mistakes}}\n\nWords from the list they have already mastered: {{mastered}}\n\nPlease:\n1. Group the mistakes by pattern (e.g. double letters, silent e, vowel teams like ea/ee, b/v in Spanish) and tell me which one matters most.\n2. For each pattern, explain the rule in 2-3 sentences a primary school child can understand, with a trick to remember it.\n3. If a word doesn't follow any rule and just has to be memorised, say so clearly; don't make up rules.\n4. Suggest 5 new words with the same pattern to practise, and a short 5-minute game or exercise.\n\nKeep the answer short, in English, with headings and bullet points."
+    }
   }
 }

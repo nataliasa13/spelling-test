@@ -1,12 +1,15 @@
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import type { FrequentMistake } from '../lib/progress'
+import { AskAiPanel } from './AskAiPanel'
 
 type Props = {
   mistakes: FrequentMistake[]
+  /** Prompt para «Pregunta a una IA»; null si no hay errores. */
+  aiPrompt?: string | null
 }
 
-export function FrequentMistakesPanel({ mistakes }: Props) {
+export function FrequentMistakesPanel({ mistakes, aiPrompt }: Props) {
   const { t } = useTranslation()
 
   return (
@@ -65,6 +68,7 @@ export function FrequentMistakesPanel({ mistakes }: Props) {
           ))}
         </ul>
       )}
+      {aiPrompt ? <AskAiPanel prompt={aiPrompt} /> : null}
     </section>
   )
 }
