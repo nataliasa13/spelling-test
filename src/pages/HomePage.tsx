@@ -127,6 +127,15 @@ export function HomePage() {
               </span>
             </Link>
 
+            {mistakeWordCount > 0 ? (
+              <AskAiHomeCard
+                key={`ai-${practiceLang}`}
+                progress={progress}
+                lang={practiceLang}
+                words={langList}
+              />
+            ) : null}
+
             <div className="activity-grid__pair">
               <Link
                 to="/words"
@@ -200,15 +209,6 @@ export function HomePage() {
               </Link>
             </div>
           </nav>
-
-          {mistakeWordCount > 0 ? (
-            <AskAiHomeCard
-              key={`ai-${practiceLang}`}
-              progress={progress}
-              lang={practiceLang}
-              words={langList}
-            />
-          ) : null}
         </>
       ) : null}
 

@@ -1279,7 +1279,7 @@ button.activity-choice:not(:disabled):active {
 }
 
 .ask-ai-home {
-  margin-top: 12px;
+  width: 100%;
   border-radius: 16px;
 }
 
