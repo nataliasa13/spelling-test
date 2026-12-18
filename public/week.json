@@ -1,17 +1,17 @@
 {
   "classId": "default",
-  "weekLabel": "11 Dec 2026",
+  "weekLabel": "18 Dec 2026",
   "english": [
-    "Christmas",
-    "please",
-    "thanks",
-    "wonderful",
-    "have",
-    "your",
-    "asked",
-    "saw",
-    "will",
-    "santa"
+    "New Year",
+    "party",
+    "clock",
+    "year",
+    "happy",
+    "hope",
+    "fun",
+    "night",
+    "fireworks",
+    "January"
   ],
   "spanish": [
     "En el río hay un pez rojo.",
@@ -25,5 +25,5 @@
   "sentenceText": {
     "spanish": "En el río hay un pez rojo.\nMe gusta jugar en el monte.\nLa oveja está en el prado."
   },
-  "publishedAt": "2026-12-11T22:02:00Z"
+  "publishedAt": "2026-12-18T20:23:00Z"
 }
